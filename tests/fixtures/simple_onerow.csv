@@ -1,0 +1,9 @@
+Unit,Floorplan,Beds,Baths,Sq Ft,Status,Tenant Name,Lease Start,Lease End,Market Rent,Base Rent,Pet Rent,Parking
+101,A1,1,1.0,750,Occupied,Jane Smith,2024-01-01,2024-12-31,1500.00,1450.00,50.00,75.00
+102,A1,1,1.0,750,Occupied,Bob Jones,2024-03-01,2025-02-28,1500.00,1500.00,,
+103,B2,2,2.0,1050,Occupied,Alice Brown,2023-06-01,2024-05-31,1900.00,1850.00,50.00,
+104,B2,2,2.0,1050,Vacant,,,,,,,
+105,B2,2,2.0,1050,Occupied,Carlos Rivera,2024-02-01,2025-01-31,1900.00,1875.00,,75.00
+106,C3,3,2.0,1350,Occupied,Diana Prince,2024-04-01,2025-03-31,2400.00,2350.00,,75.00
+107,C3,3,2.0,1350,Vacant,,,,,,,
+108,A1,1,1.0,750,Occupied,Evan Thomas,2024-05-01,2025-04-30,1500.00,1500.00,,

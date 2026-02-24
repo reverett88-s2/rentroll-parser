@@ -1,0 +1,76 @@
+{
+  "total_units": 8,
+  "total_occupied": 6,
+  "overall_occupancy": 0.75,
+  "overall_avg_rent": "1898.611111111111111111111111",
+  "rows": [
+    {
+      "group_key": "A1",
+      "grouping_basis": "floorplan",
+      "floorplan": "A1",
+      "beds": 1,
+      "baths": 1.0,
+      "sqft_bucket": null,
+      "unit_count": 3,
+      "occupied_count": 3,
+      "vacant_count": 0,
+      "occupancy_rate": 1.0,
+      "avg_sqft": 750.0,
+      "avg_rent": "1483.333333333333333333333333",
+      "min_rent": "1450.00",
+      "max_rent": "1500.00",
+      "rent_per_sqft": "1.977777777777777777777777777",
+      "avg_market_rent": "1500.00",
+      "charge_breakdown": {
+        "base_rent": "1483.333333333333333333333333",
+        "parking": "75.00",
+        "pet_rent": "50.00"
+      }
+    },
+    {
+      "group_key": "B2",
+      "grouping_basis": "floorplan",
+      "floorplan": "B2",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft_bucket": null,
+      "unit_count": 3,
+      "occupied_count": 2,
+      "vacant_count": 1,
+      "occupancy_rate": 0.6667,
+      "avg_sqft": 1050.0,
+      "avg_rent": "1862.50",
+      "min_rent": "1850.00",
+      "max_rent": "1875.00",
+      "rent_per_sqft": "1.773809523809523809523809524",
+      "avg_market_rent": "1900.00",
+      "charge_breakdown": {
+        "base_rent": "1862.50",
+        "pet_rent": "50.00",
+        "parking": "75.00"
+      }
+    },
+    {
+      "group_key": "C3",
+      "grouping_basis": "floorplan",
+      "floorplan": "C3",
+      "beds": 3,
+      "baths": 2.0,
+      "sqft_bucket": null,
+      "unit_count": 2,
+      "occupied_count": 1,
+      "vacant_count": 1,
+      "occupancy_rate": 0.5,
+      "avg_sqft": 1350.0,
+      "avg_rent": "2350.00",
+      "min_rent": "2350.00",
+      "max_rent": "2350.00",
+      "rent_per_sqft": "1.740740740740740740740740741",
+      "avg_market_rent": "2400.00",
+      "charge_breakdown": {
+        "base_rent": "2350.00",
+        "parking": "75.00"
+      }
+    }
+  ]
+}

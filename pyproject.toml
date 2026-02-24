@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rentroll-parser"
+version = "0.1.0"
+description = "Production-grade multifamily rent roll parser with deterministic pipeline + optional LLM repair"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "click>=8.1",
+    "openpyxl>=3.1",
+    "pydantic>=2.5",
+    "xlrd>=2.0",
+]
+
+[project.optional-dependencies]
+pdf = [
+    "camelot-py[cv]>=0.11",   # or: "tabula-py>=2.9"
+]
+openai = ["openai>=1.0"]
+anthropic = ["anthropic>=0.40"]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "black>=23.0",
+    "ruff>=0.1",
+]
+all = ["rentroll-parser[pdf,openai,anthropic,dev]"]
+
+[project.scripts]
+rentroll = "rentroll_parser.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["rentroll_parser*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

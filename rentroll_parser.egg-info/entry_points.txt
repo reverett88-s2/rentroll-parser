@@ -1,0 +1,2 @@
+[console_scripts]
+rentroll = rentroll_parser.cli:main

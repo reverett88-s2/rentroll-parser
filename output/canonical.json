@@ -1,0 +1,1014 @@
+{
+  "units": [
+    {
+      "unit_id": {
+        "value": "101",
+        "source_header": "Unit",
+        "source_cell": "101",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "building": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "floorplan": {
+        "value": "A1",
+        "source_header": "Floorplan",
+        "source_cell": "A1",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "beds": {
+        "value": 1,
+        "source_header": "Beds",
+        "source_cell": "1",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "baths": {
+        "value": 1.0,
+        "source_header": "Baths",
+        "source_cell": "1.0",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "sqft": {
+        "value": 750,
+        "source_header": "Sq Ft",
+        "source_cell": "750",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "unit_status": {
+        "value": "occupied",
+        "source_header": "Status",
+        "source_cell": "Occupied",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 0
+    },
+    {
+      "unit_id": {
+        "value": "102",
+        "source_header": "Unit",
+        "source_cell": "102",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "building": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "floorplan": {
+        "value": "A1",
+        "source_header": "Floorplan",
+        "source_cell": "A1",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "beds": {
+        "value": 1,
+        "source_header": "Beds",
+        "source_cell": "1",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "baths": {
+        "value": 1.0,
+        "source_header": "Baths",
+        "source_cell": "1.0",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "sqft": {
+        "value": 750,
+        "source_header": "Sq Ft",
+        "source_cell": "750",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "unit_status": {
+        "value": "occupied",
+        "source_header": "Status",
+        "source_cell": "Occupied",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 1
+    },
+    {
+      "unit_id": {
+        "value": "103",
+        "source_header": "Unit",
+        "source_cell": "103",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "building": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "floorplan": {
+        "value": "B2",
+        "source_header": "Floorplan",
+        "source_cell": "B2",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "beds": {
+        "value": 2,
+        "source_header": "Beds",
+        "source_cell": "2",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "baths": {
+        "value": 2.0,
+        "source_header": "Baths",
+        "source_cell": "2.0",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "sqft": {
+        "value": 1050,
+        "source_header": "Sq Ft",
+        "source_cell": "1050",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "unit_status": {
+        "value": "occupied",
+        "source_header": "Status",
+        "source_cell": "Occupied",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 2
+    },
+    {
+      "unit_id": {
+        "value": "104",
+        "source_header": "Unit",
+        "source_cell": "104",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "building": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "floorplan": {
+        "value": "B2",
+        "source_header": "Floorplan",
+        "source_cell": "B2",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "beds": {
+        "value": 2,
+        "source_header": "Beds",
+        "source_cell": "2",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "baths": {
+        "value": 2.0,
+        "source_header": "Baths",
+        "source_cell": "2.0",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "sqft": {
+        "value": 1050,
+        "source_header": "Sq Ft",
+        "source_cell": "1050",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "unit_status": {
+        "value": "vacant",
+        "source_header": "Status",
+        "source_cell": "Vacant",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 3
+    },
+    {
+      "unit_id": {
+        "value": "105",
+        "source_header": "Unit",
+        "source_cell": "105",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "building": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "floorplan": {
+        "value": "B2",
+        "source_header": "Floorplan",
+        "source_cell": "B2",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "beds": {
+        "value": 2,
+        "source_header": "Beds",
+        "source_cell": "2",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "baths": {
+        "value": 2.0,
+        "source_header": "Baths",
+        "source_cell": "2.0",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "sqft": {
+        "value": 1050,
+        "source_header": "Sq Ft",
+        "source_cell": "1050",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "unit_status": {
+        "value": "occupied",
+        "source_header": "Status",
+        "source_cell": "Occupied",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 4
+    },
+    {
+      "unit_id": {
+        "value": "106",
+        "source_header": "Unit",
+        "source_cell": "106",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "building": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "floorplan": {
+        "value": "C3",
+        "source_header": "Floorplan",
+        "source_cell": "C3",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "beds": {
+        "value": 3,
+        "source_header": "Beds",
+        "source_cell": "3",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "baths": {
+        "value": 2.0,
+        "source_header": "Baths",
+        "source_cell": "2.0",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "sqft": {
+        "value": 1350,
+        "source_header": "Sq Ft",
+        "source_cell": "1350",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "unit_status": {
+        "value": "occupied",
+        "source_header": "Status",
+        "source_cell": "Occupied",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 5
+    },
+    {
+      "unit_id": {
+        "value": "107",
+        "source_header": "Unit",
+        "source_cell": "107",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "building": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "floorplan": {
+        "value": "C3",
+        "source_header": "Floorplan",
+        "source_cell": "C3",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "beds": {
+        "value": 3,
+        "source_header": "Beds",
+        "source_cell": "3",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "baths": {
+        "value": 2.0,
+        "source_header": "Baths",
+        "source_cell": "2.0",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "sqft": {
+        "value": 1350,
+        "source_header": "Sq Ft",
+        "source_cell": "1350",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "unit_status": {
+        "value": "vacant",
+        "source_header": "Status",
+        "source_cell": "Vacant",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 6
+    },
+    {
+      "unit_id": {
+        "value": "108",
+        "source_header": "Unit",
+        "source_cell": "108",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "building": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "floorplan": {
+        "value": "A1",
+        "source_header": "Floorplan",
+        "source_cell": "A1",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "beds": {
+        "value": 1,
+        "source_header": "Beds",
+        "source_cell": "1",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "baths": {
+        "value": 1.0,
+        "source_header": "Baths",
+        "source_cell": "1.0",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "sqft": {
+        "value": 750,
+        "source_header": "Sq Ft",
+        "source_cell": "750",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "unit_status": {
+        "value": "occupied",
+        "source_header": "Status",
+        "source_cell": "Occupied",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 7
+    }
+  ],
+  "leases": [
+    {
+      "unit_id": "101",
+      "tenant_name": {
+        "value": "Jane Smith",
+        "source_header": "Tenant Name",
+        "source_cell": "Jane Smith",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_start": {
+        "value": "2024-01-01",
+        "source_header": "Lease Start",
+        "source_cell": "2024-01-01",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_end": {
+        "value": "2024-12-31",
+        "source_header": "Lease End",
+        "source_cell": "2024-12-31",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "move_in": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "move_out": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "lease_status": {
+        "value": "unknown",
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "market_rent": {
+        "value": "1500.00",
+        "source_header": "Market Rent",
+        "source_cell": "1500.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 0
+    },
+    {
+      "unit_id": "102",
+      "tenant_name": {
+        "value": "Bob Jones",
+        "source_header": "Tenant Name",
+        "source_cell": "Bob Jones",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_start": {
+        "value": "2024-03-01",
+        "source_header": "Lease Start",
+        "source_cell": "2024-03-01",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_end": {
+        "value": "2025-02-28",
+        "source_header": "Lease End",
+        "source_cell": "2025-02-28",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "move_in": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "move_out": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "lease_status": {
+        "value": "unknown",
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "market_rent": {
+        "value": "1500.00",
+        "source_header": "Market Rent",
+        "source_cell": "1500.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 1
+    },
+    {
+      "unit_id": "103",
+      "tenant_name": {
+        "value": "Alice Brown",
+        "source_header": "Tenant Name",
+        "source_cell": "Alice Brown",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_start": {
+        "value": "2023-06-01",
+        "source_header": "Lease Start",
+        "source_cell": "2023-06-01",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_end": {
+        "value": "2024-05-31",
+        "source_header": "Lease End",
+        "source_cell": "2024-05-31",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "move_in": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "move_out": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "lease_status": {
+        "value": "unknown",
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "market_rent": {
+        "value": "1900.00",
+        "source_header": "Market Rent",
+        "source_cell": "1900.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 2
+    },
+    {
+      "unit_id": "104",
+      "tenant_name": {
+        "value": null,
+        "source_header": "Tenant Name",
+        "source_cell": "",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_start": {
+        "value": null,
+        "source_header": "Lease Start",
+        "source_cell": "",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_end": {
+        "value": null,
+        "source_header": "Lease End",
+        "source_cell": "",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "move_in": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "move_out": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "lease_status": {
+        "value": "unknown",
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "market_rent": {
+        "value": null,
+        "source_header": "Market Rent",
+        "source_cell": "",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 3
+    },
+    {
+      "unit_id": "105",
+      "tenant_name": {
+        "value": "Carlos Rivera",
+        "source_header": "Tenant Name",
+        "source_cell": "Carlos Rivera",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_start": {
+        "value": "2024-02-01",
+        "source_header": "Lease Start",
+        "source_cell": "2024-02-01",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_end": {
+        "value": "2025-01-31",
+        "source_header": "Lease End",
+        "source_cell": "2025-01-31",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "move_in": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "move_out": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "lease_status": {
+        "value": "unknown",
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "market_rent": {
+        "value": "1900.00",
+        "source_header": "Market Rent",
+        "source_cell": "1900.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 4
+    },
+    {
+      "unit_id": "106",
+      "tenant_name": {
+        "value": "Diana Prince",
+        "source_header": "Tenant Name",
+        "source_cell": "Diana Prince",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_start": {
+        "value": "2024-04-01",
+        "source_header": "Lease Start",
+        "source_cell": "2024-04-01",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_end": {
+        "value": "2025-03-31",
+        "source_header": "Lease End",
+        "source_cell": "2025-03-31",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "move_in": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "move_out": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "lease_status": {
+        "value": "unknown",
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "market_rent": {
+        "value": "2400.00",
+        "source_header": "Market Rent",
+        "source_cell": "2400.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 5
+    },
+    {
+      "unit_id": "107",
+      "tenant_name": {
+        "value": null,
+        "source_header": "Tenant Name",
+        "source_cell": "",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_start": {
+        "value": null,
+        "source_header": "Lease Start",
+        "source_cell": "",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_end": {
+        "value": null,
+        "source_header": "Lease End",
+        "source_cell": "",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "move_in": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "move_out": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "lease_status": {
+        "value": "unknown",
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "market_rent": {
+        "value": null,
+        "source_header": "Market Rent",
+        "source_cell": "",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 6
+    },
+    {
+      "unit_id": "108",
+      "tenant_name": {
+        "value": "Evan Thomas",
+        "source_header": "Tenant Name",
+        "source_cell": "Evan Thomas",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_start": {
+        "value": "2024-05-01",
+        "source_header": "Lease Start",
+        "source_cell": "2024-05-01",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "lease_end": {
+        "value": "2025-04-30",
+        "source_header": "Lease End",
+        "source_cell": "2025-04-30",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "move_in": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "move_out": {
+        "value": null,
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "lease_status": {
+        "value": "unknown",
+        "source_header": "",
+        "source_cell": "",
+        "confidence": 0.0,
+        "notes": ""
+      },
+      "market_rent": {
+        "value": "1500.00",
+        "source_header": "Market Rent",
+        "source_cell": "1500.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 7
+    }
+  ],
+  "charges": [
+    {
+      "unit_id": "101",
+      "category": "base_rent",
+      "description": "Base Rent",
+      "amount_monthly": {
+        "value": "1450.00",
+        "source_header": "Base Rent",
+        "source_cell": "1450.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 0,
+      "source_header": "Base Rent"
+    },
+    {
+      "unit_id": "101",
+      "category": "parking",
+      "description": "Parking",
+      "amount_monthly": {
+        "value": "75.00",
+        "source_header": "Parking",
+        "source_cell": "75.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 0,
+      "source_header": "Parking"
+    },
+    {
+      "unit_id": "101",
+      "category": "pet_rent",
+      "description": "Pet Rent",
+      "amount_monthly": {
+        "value": "50.00",
+        "source_header": "Pet Rent",
+        "source_cell": "50.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 0,
+      "source_header": "Pet Rent"
+    },
+    {
+      "unit_id": "102",
+      "category": "base_rent",
+      "description": "Base Rent",
+      "amount_monthly": {
+        "value": "1500.00",
+        "source_header": "Base Rent",
+        "source_cell": "1500.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 1,
+      "source_header": "Base Rent"
+    },
+    {
+      "unit_id": "103",
+      "category": "base_rent",
+      "description": "Base Rent",
+      "amount_monthly": {
+        "value": "1850.00",
+        "source_header": "Base Rent",
+        "source_cell": "1850.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 2,
+      "source_header": "Base Rent"
+    },
+    {
+      "unit_id": "103",
+      "category": "pet_rent",
+      "description": "Pet Rent",
+      "amount_monthly": {
+        "value": "50.00",
+        "source_header": "Pet Rent",
+        "source_cell": "50.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 2,
+      "source_header": "Pet Rent"
+    },
+    {
+      "unit_id": "105",
+      "category": "base_rent",
+      "description": "Base Rent",
+      "amount_monthly": {
+        "value": "1875.00",
+        "source_header": "Base Rent",
+        "source_cell": "1875.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 4,
+      "source_header": "Base Rent"
+    },
+    {
+      "unit_id": "105",
+      "category": "parking",
+      "description": "Parking",
+      "amount_monthly": {
+        "value": "75.00",
+        "source_header": "Parking",
+        "source_cell": "75.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 4,
+      "source_header": "Parking"
+    },
+    {
+      "unit_id": "106",
+      "category": "base_rent",
+      "description": "Base Rent",
+      "amount_monthly": {
+        "value": "2350.00",
+        "source_header": "Base Rent",
+        "source_cell": "2350.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 5,
+      "source_header": "Base Rent"
+    },
+    {
+      "unit_id": "106",
+      "category": "parking",
+      "description": "Parking",
+      "amount_monthly": {
+        "value": "75.00",
+        "source_header": "Parking",
+        "source_cell": "75.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 5,
+      "source_header": "Parking"
+    },
+    {
+      "unit_id": "108",
+      "category": "base_rent",
+      "description": "Base Rent",
+      "amount_monthly": {
+        "value": "1500.00",
+        "source_header": "Base Rent",
+        "source_cell": "1500.00",
+        "confidence": 1.0,
+        "notes": ""
+      },
+      "raw_row_index": 7,
+      "source_header": "Base Rent"
+    }
+  ],
+  "metadata": {
+    "source_file": "tests\\fixtures\\simple_onerow.csv",
+    "sheet_name": null,
+    "total_raw_rows": 8,
+    "data_rows_parsed": 8,
+    "units_found": 8,
+    "charges_found": 11,
+    "exceptions_count": 0,
+    "llm_repairs": 0,
+    "warnings": [],
+    "parsing_confidence": 1.0
+  }
+}
